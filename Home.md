@@ -1,1 +1,2 @@
-Welcome to the SeniorDesign wiki!
+Welcome to the wiki for our senior design project!
+
